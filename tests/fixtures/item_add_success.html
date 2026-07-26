@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Available item</title></head>
+  <body>
+    <span id="gh-cart-n">2</span>
+    <select data-variant-name="size" required>
+      <option value="">Select size</option>
+      <option value="M">Medium</option>
+      <option value="L">Large</option>
+    </select>
+    <select name="quantity">
+      <option value="1">1</option>
+      <option value="2" selected>2</option>
+    </select>
+    <button
+      id="atcBtn_btn_1"
+      type="button"
+      onclick="
+        document.getElementById('gh-cart-n').textContent = '3';
+        document.getElementById('confirmation').hidden = false;
+      "
+    >Add to cart</button>
+    <div
+      id="confirmation"
+      data-testid="add-to-cart-success"
+      aria-live="polite"
+      hidden
+    >Added to cart</div>
+  </body>
+</html>
