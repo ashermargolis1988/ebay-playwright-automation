@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Custom eBay variants</title>
+    <style>
+      .vim.x-sku { position: relative; margin-bottom: 8px; }
+      [role="listbox"] {
+        position: absolute;
+        z-index: 2;
+        width: 320px;
+        padding: 8px;
+        background: white;
+        border: 1px solid black;
+      }
+    </style>
+    <script>
+      document.addEventListener("keydown", event => {
+        if (event.key !== "Escape") return;
+        document.querySelectorAll("[role='listbox']").forEach(listbox => {
+          listbox.hidden = true;
+          listbox.previousElementSibling.setAttribute("aria-expanded", "false");
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <div class="vim x-sku">
+      <button type="button" aria-haspopup="listbox"
+        aria-expanded="false"
+        onclick="
+          this.nextElementSibling.hidden = false;
+          this.setAttribute('aria-expanded', 'true');
+        ">
+        <span class="btn__label">Size-:</span>
+        <span class="btn__text">Select</span>
+      </button>
+      <div role="listbox" hidden>
+        <div role="option" data-sku-value-name="40"
+          onclick="
+            this.parentElement.previousElementSibling
+              .querySelector('.btn__text').textContent = '40';
+          ">40</div>
+        <div role="option" data-sku-value-name="41"
+          onclick="
+            this.parentElement.previousElementSibling
+              .querySelector('.btn__text').textContent = '41';
+          ">41</div>
+      </div>
+    </div>
+
+    <div class="vim x-sku">
+      <button type="button" aria-haspopup="listbox"
+        aria-expanded="false"
+        onclick="
+          this.nextElementSibling.hidden = false;
+          this.setAttribute('aria-expanded', 'true');
+        ">
+        <span class="btn__label">Color-:</span>
+        <span class="btn__text">Select</span>
+      </button>
+      <div role="listbox" hidden>
+        <div role="option" data-sku-value-name="Black"
+          onclick="
+            this.parentElement.previousElementSibling
+              .querySelector('.btn__text').textContent = 'Black';
+            this.parentElement.hidden = true;
+          ">Black</div>
+        <div role="option" data-sku-value-name="Blue" aria-disabled="true">
+          Blue
+        </div>
+      </div>
+    </div>
+
+    <input name="quantity" type="text" value="1" disabled>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Test and browser artifacts
+reports/
+artifacts/
+screenshots/
+traces/
+test-results/
+playwright-report/
+debug.log
+
+# Local environment files (keep the documented template)
+.env
+.env.*
+!.env.example
+
+# Temporary inspection output
+.tmp-docx-inspect/
+
+# Editors and operating systems
+.agents/
+.codex/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

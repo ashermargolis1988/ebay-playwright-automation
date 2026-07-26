@@ -1,0 +1,26 @@
+default_profile: local
+
+profiles:
+  local:
+    base_url: "https://www.ebay.com"
+    locale: "en-US"
+    currency: "USD"
+    auth_mode: "guest"
+    headless: true
+    action_timeout_ms: 10000
+    navigation_timeout_ms: 30000
+    max_pages: 10
+    random_seed: 42
+    artifact_directory: "reports/artifacts"
+
+  ci:
+    base_url: "https://www.ebay.com"
+    locale: "en-US"
+    currency: "USD"
+    auth_mode: "guest"
+    headless: true
+    action_timeout_ms: 15000
+    navigation_timeout_ms: 45000
+    max_pages: 10
+    random_seed: 42
+    artifact_directory: "reports/artifacts"

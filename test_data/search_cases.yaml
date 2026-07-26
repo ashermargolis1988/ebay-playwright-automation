@@ -1,0 +1,7 @@
+search_cases:
+  - id: "shoes_under_budget"
+    enabled: true
+    query: "shoes"
+    max_price: "220.00"
+    limit: 5
+    currency: "USD"

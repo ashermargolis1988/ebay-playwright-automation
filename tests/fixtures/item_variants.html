@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Item with required variants</title></head>
+  <body>
+    <label for="item-size">Size</label>
+    <select id="item-size" data-variant-name="size" required>
+      <option value="">Select size</option>
+      <option value="S" disabled>Small</option>
+      <option value="M">Medium</option>
+      <option value="L">Large</option>
+    </select>
+
+    <label for="item-color">Color</label>
+    <select id="item-color" aria-label="Color" aria-required="true">
+      <option value="-1">Choose color</option>
+      <option value="red">Red</option>
+      <option value="blue" disabled>Blue</option>
+      <option value="green">Green</option>
+    </select>
+
+    <label for="quantity">Quantity</label>
+    <select id="quantity" name="quantity">
+      <option value="1">1</option>
+      <option value="2" selected>2</option>
+    </select>
+  </body>
+</html>

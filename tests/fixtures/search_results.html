@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Local eBay result fixture</title>
+  </head>
+  <body>
+    <ul>
+      <li class="s-card s-card--vertical">
+        <a href="/itm/111111111111?hash=first">First eligible item</a>
+        <span class="s-card__price">$50.00</span>
+      </li>
+      <li class="featured s-card s-card--vertical">
+        <a href="/itm/Boundary-Item/222222222222?campaign=test">
+          Exact boundary item
+        </a>
+        <span class="s-card__price">$220.00</span>
+      </li>
+      <li class="s-card s-card--vertical">
+        <a href="https://www.ebay.com/itm/Duplicate/111111111111#details">
+          Duplicate of first item
+        </a>
+        <span class="s-card__price">$40.00</span>
+      </li>
+      <li class="s-card s-card--vertical">
+        <a href="/itm/333333333333">Over budget item</a>
+        <span class="s-card__price">$220.01</span>
+      </li>
+      <li class="s-card s-card--vertical">
+        <a href="/itm/not-a-numeric-id">Invalid item URL</a>
+        <span class="s-card__price">$10.00</span>
+      </li>
+      <li class="s-card s-card--vertical">
+        <a href="/itm/444444444444">Missing price item</a>
+      </li>
+      <li class="s-card s-card--vertical">
+        <a href="/itm/555555555555">Malformed price item</a>
+        <span class="s-card__price">N/A</span>
+      </li>
+      <li class="s-card s-card--vertical">
+        <a href="/itm/666666666666?var=123">Eligible range item</a>
+        <span class="s-card__price">$1.32 to $2.65</span>
+      </li>
+      <li class="not-a-result-card">
+        <a href="/itm/777777777777">Must not be discovered</a>
+        <span class="s-card__price">$1.00</span>
+      </li>
+    </ul>
+  </body>
+</html>
